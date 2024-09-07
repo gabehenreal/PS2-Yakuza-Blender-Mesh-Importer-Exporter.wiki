@@ -1,0 +1,28 @@
+# Welcome to the PS2-Yakuza-Blender-Mesh-Importer-Exporter wiki!
+
+This is a Blender addon that allows to import OME, OMZ (3_0.dat or other equivalent) from the PS2 and HD versions (PS3 and WiiU) of Yakuza 1 and 2.
+
+## Features:
+
+OME mesh import (Type: ODBP)
+OMZ mesh import
+## Upcoming Features:
+
+OME mesh import (For all available types)
+OME mesh export (Type: ODBP)
+OMZ mesh export
+
+## Credits:
+Special thanks goes to:
+-[Timo654](https://github.com/Timo654) ,[SamuraiOndo](https://github.com/SamuraiOndo), Kan and Jhrino for their valuable contributions in reverse-engineering the OME/OMZ format!
+-[Hamzaxx360](https://github.com/Hamzaxx370) for his help in parsing OMZ and helping with code improvements
+-[SutandoTsukai](https://github.com/mosamadeeb) for his [binary reader](https://github.com/mosamadeeb/PyBinaryReader)!
+
+## Suggested Tools:
+We recommend you to use [DATman](https://github.com/SamuraiOndo/DATMan) by [SamuraiOndo](https://github.com/SamuraiOndo) for extraction of DAT files and other archives like arc,bin etc.
+
+## Code Citatations:
+During the developemnt of the addon, some sources were used for some aspects of the code:
+-Parsing UV in Blender via Bmesh: [Link](https://behreajj.medium.com/shaping-models-with-bmesh-in-blender-2-9-2f4fcc889bf0)
+-Parsing custom vertex normals in Blender: [Link](https://blender.stackexchange.com/questions/165115/how-to-set-custom-vertex-normals-for-certain-vertices-using-python)
+

@@ -9,7 +9,7 @@ Once you have clicked on 'PS2/PS3 Yakuza OME (chara and multimesh)', you will be
 ![Blender File View 9_7_2024 10_06_08 PM](https://github.com/user-attachments/assets/3adcb789-b077-4f59-b251-d54c2c04c194)\
 NOTE: You will have to navigate to the folder/directory where the file is in.
 
-You will see 6 options:
+You will see 12 options:
 
 1) **Load Armature**: Enabled by default, if disabled, will not load the armature.
 
@@ -30,5 +30,22 @@ Else it will revert the mesh and other related data to how it originally was.\
 
 6) **Debug data**: Disabled by default, if enabled it will print debug data to console.\
 ![Screenshot 2024-09-07 222310](https://github.com/user-attachments/assets/65f2d2cc-7ada-42b3-a4bf-e3d7cfc2f016)
+
+7) **Load Physics Data**: Enabled by default, if disabled, will not load the physics data of the mesh if available.
+
+8) **Load Origin points**: Enabled by default, if disabled, will not load the origin points.
+
+9) **Texture Directory**: For stage texture importing. Input the path to where the extracted textures reside at.\
+``Example: E:\Media3\Arc\extracted\ST_SERENA1.arc.unpack\MEDIA\STAGE\ST_SERENA1\ST_SERENA1.DAT.unpack\ ``\
+(make sure to add the "\\" at the end of the file)
+
+10) **Image Name**: For stage texture importing, type the "common name" of the image.\
+Example: From the 2 images, 1-0_0.png and 1-0_1.png, "1-0_" is common, the next number is an iterated value and will be made automatically.
+
+11) **Image Format**: For stage texture importing, Type the format of the image with the "." at the start.\
+``Example: .png``
+
+12) **TXB filepath**: For stage texture importing. Input the path to where the TXB file resides at.\
+``Example: E:\Media3\Arc\extracted\ST_SERENA1.arc.unpack\MEDIA\STAGE\ST_SERENA1\ST_SERENA1.DAT.unpack\1-0.TXB ``
 
 
